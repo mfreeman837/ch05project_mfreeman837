@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Me</title>
+
+  <!-- Font and style stuff -->
+  <link rel="stylesheet" href="./styles/main.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <script src="./scripts/form-validation.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <h1>Contact Me</h1>
+
+    <!-- Navigation -->
+    <nav aria-label="Main">
+      <ul class="nav">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Contact Form</h2>
+
+    <!-- Main Form -->
+    <form id="contact-form" novalidate>
+      <div class="form-row">
+        <label for="email">Email *</label>
+        <input id="email" name="email" type="email" class="required" placeholder="you@example.com" />
+      </div>
+
+      <div class="form-row">
+        <label for="fullName">Full Name</label>
+        <input id="fullName" name="fullName" type="text" placeholder="John Smith" />
+      </div>
+
+      <div class="form-row">
+        <label for="topic">Topic *</label>
+        <select id="topic" name="topic" class="required">
+          <option value="">N/A</option>
+          <option>Grades</option>
+          <option>Issues</option>
+          <option>General</option>
+        </select>
+      </div>
+
+      <div class="form-row">
+        <label for="message">Message *</label>
+        <textarea id="message" name="message" class="required" rows="5" placeholder="The message about your related topic..."></textarea>
+      </div>
+
+      <input id="submitBtn" type="button" value="Submit" />
+    </form>
+
+    <!-- Error status -->
+    <span id="missing-count" class="status"></span>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2025 Michael Freeman</p>
+  </footer>
+</body>
+</html>

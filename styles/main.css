@@ -1,0 +1,103 @@
+body{
+  margin: 0;
+  font-family: "Montserrat", sans-serif;
+  line-height: 1.5;
+  background: #f8fafc;
+  color: #0f172a;
+}
+
+.site-header{
+  background: white;
+  border-bottom: 1px solid #e5e7eb;
+  padding: 0.75rem;
+  text-align: center;
+}
+
+h1{
+  margin: 0 0 0.75rem 0;
+  font-size: 2.5rem;
+}
+
+.nav{
+  list-style: none;
+  display: flex;
+  gap: 2rem;
+  padding: 0;
+  margin: 0;
+  justify-content: center; /* Centers horizontally */
+}
+
+.nav a{
+  text-decoration: none;
+  color: #eb9525;
+  font-weight: 600;
+  text-align: center;
+}
+
+main{
+  max-width: 720px;
+  margin: 1.5rem auto;
+  padding: 1rem;
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 0.75rem;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.03);
+}
+
+h2{
+  margin-top: 0;
+}
+
+.form-row{
+  display: grid;
+  grid-template-columns: 160px 1fr;
+  align-items: center;
+  gap: .75rem;
+  margin-bottom: .9rem;
+}
+
+.form-row label{
+  font-weight: 600;
+}
+
+input[type="text"],
+input[type="email"],
+select{
+  padding: .6rem .7rem;
+  border: 2px solid #e5e7eb;
+  border-radius: .5rem;
+  outline: none;
+}
+
+input[type="button"]{
+  margin-top: .5rem;
+  padding: .7rem 1rem;
+  border: 0;
+  border-radius: .55rem;
+  background: black;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.status{
+  display: block;
+  margin-top: .75rem;
+  font-size: .85rem;
+  color: black;
+}
+
+.required{
+  border-color: #ffcc00 !important; /* Needs to be important or the first two inputs stay grey for some reason */
+}
+
+.invalid{
+  border-color: #ec0000 !important; /* Same thing as above, it will remain yellow without this*/
+  background: #fff5f5;
+}
+
+.site-footer{
+  text-align: center;
+  color: #686d78;
+  padding: 2rem 1rem 3rem;
+}
